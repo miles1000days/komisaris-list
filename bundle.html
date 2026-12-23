@@ -349,7 +349,8 @@ tbody tr:last-child td{border-bottom:0}
   padding:3px 10px;font-size:10.5px;font-weight:800;letter-spacing:.1em;text-transform:uppercase;
 }
 .bcard-kicker{font-size:10.5px;font-weight:700;letter-spacing:.18em;text-transform:uppercase;color:var(--muted)}
-.bcard-kontak{font-size:15.5px;font-weight:700;margin-top:3px}
+.bcard-range{align-self:flex-start;display:inline-block;max-width:100%;margin-top:9px;background:var(--mint);border:1.5px solid var(--ink);border-radius:8px;padding:4px 9px;font-size:11.5px;font-weight:800;line-height:1.35;font-variant-numeric:tabular-nums}
+.bcard-kontak{font-size:15.5px;font-weight:700;margin-top:8px}
 .bcard-price{font-size:clamp(30px,2.6vw,36px);font-weight:800;letter-spacing:-.03em;line-height:1;margin-top:14px;font-variant-numeric:tabular-nums}
 .bcard-per{font-size:12.5px;color:var(--muted);margin-top:7px}
 .bchip{align-self:flex-start;display:inline-block;background:var(--gold);border:1.5px solid var(--ink);border-radius:999px;padding:4px 10px;font-size:11.5px;font-weight:800;margin-top:12px;font-variant-numeric:tabular-nums}
@@ -587,7 +588,7 @@ details[open] summary .plus::after{opacity:0}
     <div class="shell">
       <p class="eyebrow gold">Bundle</p>
       <h1>Mau banyak sekaligus? <span class="hl-gold">Satu blok, satu harga.</span></h1>
-      <p>Bundle isinya paket berurutan, bukan data baru. Tiap paket tetap 500 kontak: 318 WA, 182 kantor, 33 sampai 35 provinsi, 0 duplikat. Blok yang berbeda tidak tumpang tindih, jadi kamu bisa ambil beberapa blok tanpa dapat kontak kembar.</p>
+      <p>Bundle isinya paket berurutan, bukan data baru. Tiap paket tetap 500 kontak: 318 WA, 182 kantor, 33 sampai 35 provinsi, 0 duplikat. Tiap kartu menyebut rentang PDF dan nomor kontaknya. Contoh: blok 06-10 berisi PDF 06-10 dengan kontak nomor 2.501 sampai 5.000. Blok yang berbeda tidak tumpang tindih, jadi kamu bisa ambil beberapa blok tanpa dapat kontak kembar.</p>
       <div class="hero-actions">
         <a class="btn" href="#bundle-5">Lihat blok 5 paket <span class="arrow" aria-hidden="true">&rarr;</span></a>
         <a class="btn btn-ghost" href="#arsip">Arsip lengkap 66 paket</a>
@@ -603,170 +604,196 @@ details[open] summary .plus::after{opacity:0}
       <div class="bgrid bgrid-wide">
         <article class="bcard" id="b-b5">
           
-          <p class="bcard-kicker">Bundle 5 · 5 paket</p>
+          <p class="bcard-kicker">Bundle 5</p>
+          <p class="bcard-range">PDF 01-05 · kontak 1–2.500</p>
           <p class="bcard-kontak">2.500 kontak</p>
           <p class="bcard-price">Rp145.000</p>
           <p class="bcard-per">Rp29.000 per paket · Rp58 per kontak</p>
           <p class="bchip">Hemat Rp30.000 (17%)</p>
           <ul class="bcard-list">
-            <li>5 PDF, 5 CSV, 5 TXT</li>
-            <li>ZIP tunggal, folder per paket</li>
+            <li>PDF 01-05 (5 PDF)</li>
+            <li>Kontak urut 1–2.500</li>
+            <li>5 PDF, 5 CSV, 5 TXT dalam satu ZIP</li>
           </ul>
           <a class="btn btn-block btn-gold" href="https://lynk.id/marszye/86e9gz33e667/checkout" data-buy-bundle="b5">Beli Bundle 5 · Rp145.000</a>
         </article>
         <article class="bcard" id="b-b5_06_10">
           
-          <p class="bcard-kicker">Bundle 5 · 5 paket</p>
+          <p class="bcard-kicker">Bundle 5</p>
+          <p class="bcard-range">PDF 06-10 · kontak 2.501–5.000</p>
           <p class="bcard-kontak">2.500 kontak</p>
           <p class="bcard-price">Rp145.000</p>
           <p class="bcard-per">Rp29.000 per paket · Rp58 per kontak</p>
           <p class="bchip">Hemat Rp30.000 (17%)</p>
           <ul class="bcard-list">
-            <li>5 PDF, 5 CSV, 5 TXT</li>
-            <li>ZIP tunggal, folder per paket</li>
+            <li>PDF 06-10 (5 PDF)</li>
+            <li>Kontak urut 2.501–5.000</li>
+            <li>5 PDF, 5 CSV, 5 TXT dalam satu ZIP</li>
           </ul>
           <p class="bcard-soon">Checkout segera aktif</p>
         </article>
         <article class="bcard" id="b-b5_11_15">
           
-          <p class="bcard-kicker">Bundle 5 · 5 paket</p>
+          <p class="bcard-kicker">Bundle 5</p>
+          <p class="bcard-range">PDF 11-15 · kontak 5.001–7.500</p>
           <p class="bcard-kontak">2.500 kontak</p>
           <p class="bcard-price">Rp145.000</p>
           <p class="bcard-per">Rp29.000 per paket · Rp58 per kontak</p>
           <p class="bchip">Hemat Rp30.000 (17%)</p>
           <ul class="bcard-list">
-            <li>5 PDF, 5 CSV, 5 TXT</li>
-            <li>ZIP tunggal, folder per paket</li>
+            <li>PDF 11-15 (5 PDF)</li>
+            <li>Kontak urut 5.001–7.500</li>
+            <li>5 PDF, 5 CSV, 5 TXT dalam satu ZIP</li>
           </ul>
           <p class="bcard-soon">Checkout segera aktif</p>
         </article>
         <article class="bcard" id="b-b5_16_20">
           
-          <p class="bcard-kicker">Bundle 5 · 5 paket</p>
+          <p class="bcard-kicker">Bundle 5</p>
+          <p class="bcard-range">PDF 16-20 · kontak 7.501–10.000</p>
           <p class="bcard-kontak">2.500 kontak</p>
           <p class="bcard-price">Rp145.000</p>
           <p class="bcard-per">Rp29.000 per paket · Rp58 per kontak</p>
           <p class="bchip">Hemat Rp30.000 (17%)</p>
           <ul class="bcard-list">
-            <li>5 PDF, 5 CSV, 5 TXT</li>
-            <li>ZIP tunggal, folder per paket</li>
+            <li>PDF 16-20 (5 PDF)</li>
+            <li>Kontak urut 7.501–10.000</li>
+            <li>5 PDF, 5 CSV, 5 TXT dalam satu ZIP</li>
           </ul>
           <p class="bcard-soon">Checkout segera aktif</p>
         </article>
         <article class="bcard" id="b-b5_21_25">
           
-          <p class="bcard-kicker">Bundle 5 · 5 paket</p>
+          <p class="bcard-kicker">Bundle 5</p>
+          <p class="bcard-range">PDF 21-25 · kontak 10.001–12.500</p>
           <p class="bcard-kontak">2.500 kontak</p>
           <p class="bcard-price">Rp145.000</p>
           <p class="bcard-per">Rp29.000 per paket · Rp58 per kontak</p>
           <p class="bchip">Hemat Rp30.000 (17%)</p>
           <ul class="bcard-list">
-            <li>5 PDF, 5 CSV, 5 TXT</li>
-            <li>ZIP tunggal, folder per paket</li>
+            <li>PDF 21-25 (5 PDF)</li>
+            <li>Kontak urut 10.001–12.500</li>
+            <li>5 PDF, 5 CSV, 5 TXT dalam satu ZIP</li>
           </ul>
           <p class="bcard-soon">Checkout segera aktif</p>
         </article>
         <article class="bcard" id="b-b5_26_30">
           
-          <p class="bcard-kicker">Bundle 5 · 5 paket</p>
+          <p class="bcard-kicker">Bundle 5</p>
+          <p class="bcard-range">PDF 26-30 · kontak 12.501–15.000</p>
           <p class="bcard-kontak">2.500 kontak</p>
           <p class="bcard-price">Rp145.000</p>
           <p class="bcard-per">Rp29.000 per paket · Rp58 per kontak</p>
           <p class="bchip">Hemat Rp30.000 (17%)</p>
           <ul class="bcard-list">
-            <li>5 PDF, 5 CSV, 5 TXT</li>
-            <li>ZIP tunggal, folder per paket</li>
+            <li>PDF 26-30 (5 PDF)</li>
+            <li>Kontak urut 12.501–15.000</li>
+            <li>5 PDF, 5 CSV, 5 TXT dalam satu ZIP</li>
           </ul>
           <p class="bcard-soon">Checkout segera aktif</p>
         </article>
         <article class="bcard" id="b-b5_31_35">
           
-          <p class="bcard-kicker">Bundle 5 · 5 paket</p>
+          <p class="bcard-kicker">Bundle 5</p>
+          <p class="bcard-range">PDF 31-35 · kontak 15.001–17.500</p>
           <p class="bcard-kontak">2.500 kontak</p>
           <p class="bcard-price">Rp145.000</p>
           <p class="bcard-per">Rp29.000 per paket · Rp58 per kontak</p>
           <p class="bchip">Hemat Rp30.000 (17%)</p>
           <ul class="bcard-list">
-            <li>5 PDF, 5 CSV, 5 TXT</li>
-            <li>ZIP tunggal, folder per paket</li>
+            <li>PDF 31-35 (5 PDF)</li>
+            <li>Kontak urut 15.001–17.500</li>
+            <li>5 PDF, 5 CSV, 5 TXT dalam satu ZIP</li>
           </ul>
           <p class="bcard-soon">Checkout segera aktif</p>
         </article>
         <article class="bcard" id="b-b5_36_40">
           
-          <p class="bcard-kicker">Bundle 5 · 5 paket</p>
+          <p class="bcard-kicker">Bundle 5</p>
+          <p class="bcard-range">PDF 36-40 · kontak 17.501–20.000</p>
           <p class="bcard-kontak">2.500 kontak</p>
           <p class="bcard-price">Rp145.000</p>
           <p class="bcard-per">Rp29.000 per paket · Rp58 per kontak</p>
           <p class="bchip">Hemat Rp30.000 (17%)</p>
           <ul class="bcard-list">
-            <li>5 PDF, 5 CSV, 5 TXT</li>
-            <li>ZIP tunggal, folder per paket</li>
+            <li>PDF 36-40 (5 PDF)</li>
+            <li>Kontak urut 17.501–20.000</li>
+            <li>5 PDF, 5 CSV, 5 TXT dalam satu ZIP</li>
           </ul>
           <p class="bcard-soon">Checkout segera aktif</p>
         </article>
         <article class="bcard" id="b-b5_41_45">
           
-          <p class="bcard-kicker">Bundle 5 · 5 paket</p>
+          <p class="bcard-kicker">Bundle 5</p>
+          <p class="bcard-range">PDF 41-45 · kontak 20.001–22.500</p>
           <p class="bcard-kontak">2.500 kontak</p>
           <p class="bcard-price">Rp145.000</p>
           <p class="bcard-per">Rp29.000 per paket · Rp58 per kontak</p>
           <p class="bchip">Hemat Rp30.000 (17%)</p>
           <ul class="bcard-list">
-            <li>5 PDF, 5 CSV, 5 TXT</li>
-            <li>ZIP tunggal, folder per paket</li>
+            <li>PDF 41-45 (5 PDF)</li>
+            <li>Kontak urut 20.001–22.500</li>
+            <li>5 PDF, 5 CSV, 5 TXT dalam satu ZIP</li>
           </ul>
           <p class="bcard-soon">Checkout segera aktif</p>
         </article>
         <article class="bcard" id="b-b5_46_50">
           
-          <p class="bcard-kicker">Bundle 5 · 5 paket</p>
+          <p class="bcard-kicker">Bundle 5</p>
+          <p class="bcard-range">PDF 46-50 · kontak 22.501–25.000</p>
           <p class="bcard-kontak">2.500 kontak</p>
           <p class="bcard-price">Rp145.000</p>
           <p class="bcard-per">Rp29.000 per paket · Rp58 per kontak</p>
           <p class="bchip">Hemat Rp30.000 (17%)</p>
           <ul class="bcard-list">
-            <li>5 PDF, 5 CSV, 5 TXT</li>
-            <li>ZIP tunggal, folder per paket</li>
+            <li>PDF 46-50 (5 PDF)</li>
+            <li>Kontak urut 22.501–25.000</li>
+            <li>5 PDF, 5 CSV, 5 TXT dalam satu ZIP</li>
           </ul>
           <p class="bcard-soon">Checkout segera aktif</p>
         </article>
         <article class="bcard" id="b-b5_51_55">
           
-          <p class="bcard-kicker">Bundle 5 · 5 paket</p>
+          <p class="bcard-kicker">Bundle 5</p>
+          <p class="bcard-range">PDF 51-55 · kontak 25.001–27.500</p>
           <p class="bcard-kontak">2.500 kontak</p>
           <p class="bcard-price">Rp145.000</p>
           <p class="bcard-per">Rp29.000 per paket · Rp58 per kontak</p>
           <p class="bchip">Hemat Rp30.000 (17%)</p>
           <ul class="bcard-list">
-            <li>5 PDF, 5 CSV, 5 TXT</li>
-            <li>ZIP tunggal, folder per paket</li>
+            <li>PDF 51-55 (5 PDF)</li>
+            <li>Kontak urut 25.001–27.500</li>
+            <li>5 PDF, 5 CSV, 5 TXT dalam satu ZIP</li>
           </ul>
           <p class="bcard-soon">Checkout segera aktif</p>
         </article>
         <article class="bcard" id="b-b5_56_60">
           
-          <p class="bcard-kicker">Bundle 5 · 5 paket</p>
+          <p class="bcard-kicker">Bundle 5</p>
+          <p class="bcard-range">PDF 56-60 · kontak 27.501–30.000</p>
           <p class="bcard-kontak">2.500 kontak</p>
           <p class="bcard-price">Rp145.000</p>
           <p class="bcard-per">Rp29.000 per paket · Rp58 per kontak</p>
           <p class="bchip">Hemat Rp30.000 (17%)</p>
           <ul class="bcard-list">
-            <li>5 PDF, 5 CSV, 5 TXT</li>
-            <li>ZIP tunggal, folder per paket</li>
+            <li>PDF 56-60 (5 PDF)</li>
+            <li>Kontak urut 27.501–30.000</li>
+            <li>5 PDF, 5 CSV, 5 TXT dalam satu ZIP</li>
           </ul>
           <p class="bcard-soon">Checkout segera aktif</p>
         </article>
         <article class="bcard" id="b-b5_61_65">
           
-          <p class="bcard-kicker">Bundle 5 · 5 paket</p>
+          <p class="bcard-kicker">Bundle 5</p>
+          <p class="bcard-range">PDF 61-65 · kontak 30.001–32.500</p>
           <p class="bcard-kontak">2.500 kontak</p>
           <p class="bcard-price">Rp145.000</p>
           <p class="bcard-per">Rp29.000 per paket · Rp58 per kontak</p>
           <p class="bchip">Hemat Rp30.000 (17%)</p>
           <ul class="bcard-list">
-            <li>5 PDF, 5 CSV, 5 TXT</li>
-            <li>ZIP tunggal, folder per paket</li>
+            <li>PDF 61-65 (5 PDF)</li>
+            <li>Kontak urut 30.001–32.500</li>
+            <li>5 PDF, 5 CSV, 5 TXT dalam satu ZIP</li>
           </ul>
           <p class="bcard-soon">Checkout segera aktif</p>
         </article>
@@ -782,14 +809,16 @@ details[open] summary .plus::after{opacity:0}
       <div class="bgrid bgrid-wide">
         <article class="bcard" id="b-b6_61_66">
           
-          <p class="bcard-kicker">Bundle 6 · 6 paket</p>
+          <p class="bcard-kicker">Bundle 6</p>
+          <p class="bcard-range">PDF 61-66 · kontak 30.001–33.000</p>
           <p class="bcard-kontak">3.000 kontak</p>
           <p class="bcard-price">Rp174.000</p>
           <p class="bcard-per">Rp29.000 per paket · Rp58 per kontak</p>
           <p class="bchip">Hemat Rp36.000 (17%)</p>
           <ul class="bcard-list">
-            <li>6 PDF, 6 CSV, 6 TXT</li>
-            <li>ZIP tunggal, folder per paket</li>
+            <li>PDF 61-66 (6 PDF)</li>
+            <li>Kontak urut 30.001–33.000</li>
+            <li>6 PDF, 6 CSV, 6 TXT dalam satu ZIP</li>
           </ul>
           <p class="bcard-soon">Checkout segera aktif</p>
         </article>
@@ -805,79 +834,91 @@ details[open] summary .plus::after{opacity:0}
       <div class="bgrid bgrid-wide">
         <article class="bcard" id="b-b10">
           
-          <p class="bcard-kicker">Bundle 10 · 10 paket</p>
+          <p class="bcard-kicker">Bundle 10</p>
+          <p class="bcard-range">PDF 01-10 · kontak 1–5.000</p>
           <p class="bcard-kontak">5.000 kontak</p>
           <p class="bcard-price">Rp260.000</p>
           <p class="bcard-per">Rp26.000 per paket · Rp52 per kontak</p>
           <p class="bchip">Hemat Rp90.000 (26%)</p>
           <ul class="bcard-list">
-            <li>10 PDF, 10 CSV, 10 TXT</li>
-            <li>ZIP tunggal, folder per paket</li>
+            <li>PDF 01-10 (10 PDF)</li>
+            <li>Kontak urut 1–5.000</li>
+            <li>10 PDF, 10 CSV, 10 TXT dalam satu ZIP</li>
           </ul>
           <a class="btn btn-block btn-gold" href="https://lynk.id/marszye/x5xnde0vggmd/checkout" data-buy-bundle="b10">Beli Bundle 10 · Rp260.000</a>
         </article>
         <article class="bcard" id="b-b10_11_20">
           
-          <p class="bcard-kicker">Bundle 10 · 10 paket</p>
+          <p class="bcard-kicker">Bundle 10</p>
+          <p class="bcard-range">PDF 11-20 · kontak 5.001–10.000</p>
           <p class="bcard-kontak">5.000 kontak</p>
           <p class="bcard-price">Rp260.000</p>
           <p class="bcard-per">Rp26.000 per paket · Rp52 per kontak</p>
           <p class="bchip">Hemat Rp90.000 (26%)</p>
           <ul class="bcard-list">
-            <li>10 PDF, 10 CSV, 10 TXT</li>
-            <li>ZIP tunggal, folder per paket</li>
+            <li>PDF 11-20 (10 PDF)</li>
+            <li>Kontak urut 5.001–10.000</li>
+            <li>10 PDF, 10 CSV, 10 TXT dalam satu ZIP</li>
           </ul>
           <p class="bcard-soon">Checkout segera aktif</p>
         </article>
         <article class="bcard" id="b-b10_21_30">
           
-          <p class="bcard-kicker">Bundle 10 · 10 paket</p>
+          <p class="bcard-kicker">Bundle 10</p>
+          <p class="bcard-range">PDF 21-30 · kontak 10.001–15.000</p>
           <p class="bcard-kontak">5.000 kontak</p>
           <p class="bcard-price">Rp260.000</p>
           <p class="bcard-per">Rp26.000 per paket · Rp52 per kontak</p>
           <p class="bchip">Hemat Rp90.000 (26%)</p>
           <ul class="bcard-list">
-            <li>10 PDF, 10 CSV, 10 TXT</li>
-            <li>ZIP tunggal, folder per paket</li>
+            <li>PDF 21-30 (10 PDF)</li>
+            <li>Kontak urut 10.001–15.000</li>
+            <li>10 PDF, 10 CSV, 10 TXT dalam satu ZIP</li>
           </ul>
           <p class="bcard-soon">Checkout segera aktif</p>
         </article>
         <article class="bcard" id="b-b10_31_40">
           
-          <p class="bcard-kicker">Bundle 10 · 10 paket</p>
+          <p class="bcard-kicker">Bundle 10</p>
+          <p class="bcard-range">PDF 31-40 · kontak 15.001–20.000</p>
           <p class="bcard-kontak">5.000 kontak</p>
           <p class="bcard-price">Rp260.000</p>
           <p class="bcard-per">Rp26.000 per paket · Rp52 per kontak</p>
           <p class="bchip">Hemat Rp90.000 (26%)</p>
           <ul class="bcard-list">
-            <li>10 PDF, 10 CSV, 10 TXT</li>
-            <li>ZIP tunggal, folder per paket</li>
+            <li>PDF 31-40 (10 PDF)</li>
+            <li>Kontak urut 15.001–20.000</li>
+            <li>10 PDF, 10 CSV, 10 TXT dalam satu ZIP</li>
           </ul>
           <p class="bcard-soon">Checkout segera aktif</p>
         </article>
         <article class="bcard" id="b-b10_41_50">
           
-          <p class="bcard-kicker">Bundle 10 · 10 paket</p>
+          <p class="bcard-kicker">Bundle 10</p>
+          <p class="bcard-range">PDF 41-50 · kontak 20.001–25.000</p>
           <p class="bcard-kontak">5.000 kontak</p>
           <p class="bcard-price">Rp260.000</p>
           <p class="bcard-per">Rp26.000 per paket · Rp52 per kontak</p>
           <p class="bchip">Hemat Rp90.000 (26%)</p>
           <ul class="bcard-list">
-            <li>10 PDF, 10 CSV, 10 TXT</li>
-            <li>ZIP tunggal, folder per paket</li>
+            <li>PDF 41-50 (10 PDF)</li>
+            <li>Kontak urut 20.001–25.000</li>
+            <li>10 PDF, 10 CSV, 10 TXT dalam satu ZIP</li>
           </ul>
           <p class="bcard-soon">Checkout segera aktif</p>
         </article>
         <article class="bcard" id="b-b10_51_60">
           
-          <p class="bcard-kicker">Bundle 10 · 10 paket</p>
+          <p class="bcard-kicker">Bundle 10</p>
+          <p class="bcard-range">PDF 51-60 · kontak 25.001–30.000</p>
           <p class="bcard-kontak">5.000 kontak</p>
           <p class="bcard-price">Rp260.000</p>
           <p class="bcard-per">Rp26.000 per paket · Rp52 per kontak</p>
           <p class="bchip">Hemat Rp90.000 (26%)</p>
           <ul class="bcard-list">
-            <li>10 PDF, 10 CSV, 10 TXT</li>
-            <li>ZIP tunggal, folder per paket</li>
+            <li>PDF 51-60 (10 PDF)</li>
+            <li>Kontak urut 25.001–30.000</li>
+            <li>10 PDF, 10 CSV, 10 TXT dalam satu ZIP</li>
           </ul>
           <p class="bcard-soon">Checkout segera aktif</p>
         </article>
@@ -893,53 +934,61 @@ details[open] summary .plus::after{opacity:0}
       <div class="bgrid bgrid-wide">
         <article class="bcard" id="b-b15">
           
-          <p class="bcard-kicker">Bundle 15 · 15 paket</p>
+          <p class="bcard-kicker">Bundle 15</p>
+          <p class="bcard-range">PDF 01-15 · kontak 1–7.500</p>
           <p class="bcard-kontak">7.500 kontak</p>
           <p class="bcard-price">Rp360.000</p>
           <p class="bcard-per">Rp24.000 per paket · Rp48 per kontak</p>
           <p class="bchip">Hemat Rp165.000 (31%)</p>
           <ul class="bcard-list">
-            <li>15 PDF, 15 CSV, 15 TXT</li>
-            <li>ZIP tunggal, folder per paket</li>
+            <li>PDF 01-15 (15 PDF)</li>
+            <li>Kontak urut 1–7.500</li>
+            <li>15 PDF, 15 CSV, 15 TXT dalam satu ZIP</li>
           </ul>
           <a class="btn btn-block btn-gold" href="https://lynk.id/marszye/ooxrdegdw0wy/checkout" data-buy-bundle="b15">Beli Bundle 15 · Rp360.000</a>
         </article>
         <article class="bcard" id="b-b15_16_30">
           
-          <p class="bcard-kicker">Bundle 15 · 15 paket</p>
+          <p class="bcard-kicker">Bundle 15</p>
+          <p class="bcard-range">PDF 16-30 · kontak 7.501–15.000</p>
           <p class="bcard-kontak">7.500 kontak</p>
           <p class="bcard-price">Rp360.000</p>
           <p class="bcard-per">Rp24.000 per paket · Rp48 per kontak</p>
           <p class="bchip">Hemat Rp165.000 (31%)</p>
           <ul class="bcard-list">
-            <li>15 PDF, 15 CSV, 15 TXT</li>
-            <li>ZIP tunggal, folder per paket</li>
+            <li>PDF 16-30 (15 PDF)</li>
+            <li>Kontak urut 7.501–15.000</li>
+            <li>15 PDF, 15 CSV, 15 TXT dalam satu ZIP</li>
           </ul>
           <p class="bcard-soon">Checkout segera aktif</p>
         </article>
         <article class="bcard" id="b-b15_31_45">
           
-          <p class="bcard-kicker">Bundle 15 · 15 paket</p>
+          <p class="bcard-kicker">Bundle 15</p>
+          <p class="bcard-range">PDF 31-45 · kontak 15.001–22.500</p>
           <p class="bcard-kontak">7.500 kontak</p>
           <p class="bcard-price">Rp360.000</p>
           <p class="bcard-per">Rp24.000 per paket · Rp48 per kontak</p>
           <p class="bchip">Hemat Rp165.000 (31%)</p>
           <ul class="bcard-list">
-            <li>15 PDF, 15 CSV, 15 TXT</li>
-            <li>ZIP tunggal, folder per paket</li>
+            <li>PDF 31-45 (15 PDF)</li>
+            <li>Kontak urut 15.001–22.500</li>
+            <li>15 PDF, 15 CSV, 15 TXT dalam satu ZIP</li>
           </ul>
           <p class="bcard-soon">Checkout segera aktif</p>
         </article>
         <article class="bcard" id="b-b15_46_60">
           
-          <p class="bcard-kicker">Bundle 15 · 15 paket</p>
+          <p class="bcard-kicker">Bundle 15</p>
+          <p class="bcard-range">PDF 46-60 · kontak 22.501–30.000</p>
           <p class="bcard-kontak">7.500 kontak</p>
           <p class="bcard-price">Rp360.000</p>
           <p class="bcard-per">Rp24.000 per paket · Rp48 per kontak</p>
           <p class="bchip">Hemat Rp165.000 (31%)</p>
           <ul class="bcard-list">
-            <li>15 PDF, 15 CSV, 15 TXT</li>
-            <li>ZIP tunggal, folder per paket</li>
+            <li>PDF 46-60 (15 PDF)</li>
+            <li>Kontak urut 22.501–30.000</li>
+            <li>15 PDF, 15 CSV, 15 TXT dalam satu ZIP</li>
           </ul>
           <p class="bcard-soon">Checkout segera aktif</p>
         </article>
@@ -955,27 +1004,31 @@ details[open] summary .plus::after{opacity:0}
       <div class="bgrid bgrid-wide">
         <article class="bcard" id="b-b30">
           
-          <p class="bcard-kicker">Bundle 30 · 30 paket</p>
+          <p class="bcard-kicker">Bundle 30</p>
+          <p class="bcard-range">PDF 01-30 · kontak 1–15.000</p>
           <p class="bcard-kontak">15.000 kontak</p>
           <p class="bcard-price">Rp630.000</p>
           <p class="bcard-per">Rp21.000 per paket · Rp42 per kontak</p>
           <p class="bchip">Hemat Rp420.000 (40%)</p>
           <ul class="bcard-list">
-            <li>30 PDF, 30 CSV, 30 TXT</li>
-            <li>ZIP tunggal, folder per paket</li>
+            <li>PDF 01-30 (30 PDF)</li>
+            <li>Kontak urut 1–15.000</li>
+            <li>30 PDF, 30 CSV, 30 TXT dalam satu ZIP</li>
           </ul>
           <a class="btn btn-block btn-gold" href="https://lynk.id/marszye/m1x6qvm175kx/checkout" data-buy-bundle="b30">Beli Bundle 30 · Rp630.000</a>
         </article>
         <article class="bcard" id="b-b30_31_60">
           
-          <p class="bcard-kicker">Bundle 30 · 30 paket</p>
+          <p class="bcard-kicker">Bundle 30</p>
+          <p class="bcard-range">PDF 31-60 · kontak 15.001–30.000</p>
           <p class="bcard-kontak">15.000 kontak</p>
           <p class="bcard-price">Rp630.000</p>
           <p class="bcard-per">Rp21.000 per paket · Rp42 per kontak</p>
           <p class="bchip">Hemat Rp420.000 (40%)</p>
           <ul class="bcard-list">
-            <li>30 PDF, 30 CSV, 30 TXT</li>
-            <li>ZIP tunggal, folder per paket</li>
+            <li>PDF 31-60 (30 PDF)</li>
+            <li>Kontak urut 15.001–30.000</li>
+            <li>30 PDF, 30 CSV, 30 TXT dalam satu ZIP</li>
           </ul>
           <p class="bcard-soon">Checkout segera aktif</p>
         </article>
@@ -988,22 +1041,22 @@ details[open] summary .plus::after{opacity:0}
       <div class="arsip-copy">
         <p class="eyebrow gold">Arsip lengkap</p>
         <h2>Kalau kamu mau semuanya sekaligus.</h2>
-        <p class="lede lede-light">Seluruh arsip 66 paket dalam satu unduhan: <strong>33.000 kontak</strong>, Rp17.424 per paket, Rp34 per kontak. Ini harga per kontak terendah yang ada.</p>
+        <p class="lede lede-light">Seluruh arsip 66 paket dalam satu unduhan: <strong>PDF 01-66</strong>, kontak urut <strong>1 sampai 33.000</strong>, Rp17.424 per paket, Rp34 per kontak. Ini harga per kontak terendah yang ada.</p>
         <ul class="arsip-list">
           <li>66 PDF, 66 CSV, 66 TXT dalam satu ZIP</li>
-          <li>Folder paket-01 sampai paket-66</li>
+          <li>PDF 01-66, nomor kontak urut 1 sampai 33.000</li>
           <li>Hemat Rp1.160.000 (50%) dibanding beli 66 paket satuan</li>
         </ul>
         <div class="arsip-actions"><p class="bcard-soon">Checkout segera aktif</p></div>
         <p class="bundle-hand hand">satu kali bayar, bukan langganan</p>
       </div>
       <aside class="arsip-ticket">
-        <p class="at-kicker">Arsip Lengkap 01-66</p>
+        <p class="at-kicker">Arsip Lengkap · PDF 01-66</p>
         <p class="at-price">Rp1.150.000</p>
         <p class="at-per">Rp17.424 per paket · Rp34 per kontak</p>
         <dl class="at-grid">
-          <div><dt>Paket</dt><dd>66</dd></div>
-          <div><dt>Kontak</dt><dd>33.000</dd></div>
+          <div><dt>PDF</dt><dd>01-66</dd></div>
+          <div><dt>Kontak</dt><dd>1-33.000</dd></div>
           <div><dt>Hemat</dt><dd>Rp1.160.000</dd></div>
           <div><dt>Diskon</dt><dd>50%</dd></div>
         </dl>
